@@ -3,19 +3,19 @@ class Solution {
         int n = nums.length;
         int prefix[] = new int[n];
         int suffix[] = new int[n];
-        int min = nums[0];
-        int max = nums[n-1];
-        prefix[0] = min;
-        suffix[n-1] = max;
+        int max = nums[0];
+        int min = nums[n-1];
+        prefix[0] = max;
+        suffix[n-1] = min;
         for(int i = 1; i < n-1; i++){
-            if(nums[i] > min){
-                min = nums[i];
+            if(nums[i] > max){
+                max = nums[i];
             }
-            if(nums[n-1-i] < max){
-                max = nums[n-1-i];
+            if(nums[n-1-i] < min){
+                min = nums[n-1-i];
             }
-            prefix[i] = min;
-            suffix[n-1-i] = max;
+            prefix[i] = max;
+            suffix[n-1-i] = min;
         }
         int ans = 0;
         for(int i = 1; i < n-1; i++){
