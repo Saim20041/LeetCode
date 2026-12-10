@@ -8,6 +8,7 @@ class Solution {
             int from = operations[i][0];
             int to = operations[i][1];
             int index = map.get(from);
+            map.remove(from);
             nums[index] = to;
             map.put(to, index);
         }
