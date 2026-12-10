@@ -110,6 +110,7 @@ The question i have solved on leetcode with solution are here.
 | [2256-minimum-average-difference](https://github.com/Saim20041/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Saim20041/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2270-number-of-ways-to-split-array](https://github.com/Saim20041/LeetCode/tree/master/2270-number-of-ways-to-split-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Saim20041/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2381-shifting-letters-ii](https://github.com/Saim20041/LeetCode/tree/master/2381-shifting-letters-ii) |
 | [2540-minimum-common-value](https://github.com/Saim20041/LeetCode/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Saim20041/LeetCode/tree/master/2553-separate-the-digits-in-an-array) |
@@ -436,6 +437,7 @@ The question i have solved on leetcode with solution are here.
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Saim20041/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Saim20041/LeetCode/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Saim20041/LeetCode/tree/master/2248-intersection-of-multiple-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/Saim20041/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2540-minimum-common-value](https://github.com/Saim20041/LeetCode/tree/master/2540-minimum-common-value) |
 | [2606-find-the-substring-with-maximum-cost](https://github.com/Saim20041/LeetCode/tree/master/2606-find-the-substring-with-maximum-cost) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Saim20041/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -510,6 +512,7 @@ The question i have solved on leetcode with solution are here.
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/Saim20041/LeetCode/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2028-find-missing-observations](https://github.com/Saim20041/LeetCode/tree/master/2028-find-missing-observations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Saim20041/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Saim20041/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Saim20041/LeetCode/tree/master/2553-separate-the-digits-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/Saim20041/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Saim20041/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
