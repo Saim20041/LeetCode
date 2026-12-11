@@ -366,6 +366,7 @@ The question i have solved on leetcode with solution are here.
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Saim20041/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Saim20041/LeetCode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3838-weighted-word-mapping](https://github.com/Saim20041/LeetCode/tree/master/3838-weighted-word-mapping) |
+| [3913-sort-vowels-by-frequency](https://github.com/Saim20041/LeetCode/tree/master/3913-sort-vowels-by-frequency) |
 ## String Matching
 |  |
 | ------- |
@@ -487,6 +488,7 @@ The question i have solved on leetcode with solution are here.
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Saim20041/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Saim20041/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Saim20041/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3913-sort-vowels-by-frequency](https://github.com/Saim20041/LeetCode/tree/master/3913-sort-vowels-by-frequency) |
 ## Counting
 |  |
 | ------- |
@@ -498,6 +500,7 @@ The question i have solved on leetcode with solution are here.
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Saim20041/LeetCode/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Saim20041/LeetCode/tree/master/2248-intersection-of-multiple-arrays) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Saim20041/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3913-sort-vowels-by-frequency](https://github.com/Saim20041/LeetCode/tree/master/3913-sort-vowels-by-frequency) |
 ## Union-Find
 |  |
 | ------- |
