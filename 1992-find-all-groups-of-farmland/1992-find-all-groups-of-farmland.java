@@ -8,7 +8,7 @@ class Solution {
                     List<Integer> curr = new ArrayList<>();
                     curr.add(i);
                     curr.add(j);
-                    int endPoint[] = bfs(i, j, land);
+                    int endPoint[] = findCorner(i, j, land);
                     curr.add(endPoint[0]);
                     curr.add(endPoint[1]);
                     result.add(curr);
@@ -24,7 +24,7 @@ class Solution {
         return ans;
         
     }
-    public int[] bfs(int i, int j, int land[][]){
+    public int[] findCorner(int i, int j, int land[][]){
         int x = i;
         int y = j;
         while(x+1 < land.length && land[x+1][y] == 1){
