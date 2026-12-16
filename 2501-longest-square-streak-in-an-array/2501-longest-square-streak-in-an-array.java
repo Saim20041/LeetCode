@@ -10,11 +10,11 @@ class Solution {
             int count = 1;
             while(set.contains(curr * curr)){
                 long next = curr * curr;
-                if(set.contains(next)){
-                    count++;
-                    curr = next;
-                    max = Math.max(max, count);
-                }
+                
+                count++;
+                curr = next;
+                max = Math.max(max, count);
+                
             }
         }
         return max;
