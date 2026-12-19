@@ -22,9 +22,6 @@ class Solution {
                 }
             }
         }
-        if(idx == len){
-            return true;
-        }
-        return false;
+        return idx == len;
     }
 }
