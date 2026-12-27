@@ -388,6 +388,7 @@ The question i have solved on leetcode with solution are here.
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Saim20041/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Saim20041/LeetCode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3838-weighted-word-mapping](https://github.com/Saim20041/LeetCode/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/Saim20041/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3913-sort-vowels-by-frequency](https://github.com/Saim20041/LeetCode/tree/master/3913-sort-vowels-by-frequency) |
 ## String Matching
 |  |
@@ -570,6 +571,7 @@ The question i have solved on leetcode with solution are here.
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Saim20041/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3838-weighted-word-mapping](https://github.com/Saim20041/LeetCode/tree/master/3838-weighted-word-mapping) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Saim20041/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Saim20041/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -604,6 +606,7 @@ The question i have solved on leetcode with solution are here.
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Saim20041/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/Saim20041/LeetCode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Saim20041/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Saim20041/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
