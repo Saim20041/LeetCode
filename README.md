@@ -107,6 +107,7 @@ The question i have solved on leetcode with solution are here.
 | [2012-sum-of-beauty-in-the-array](https://github.com/Saim20041/LeetCode/tree/master/2012-sum-of-beauty-in-the-array) |
 | [2028-find-missing-observations](https://github.com/Saim20041/LeetCode/tree/master/2028-find-missing-observations) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Saim20041/LeetCode/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saim20041/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Saim20041/LeetCode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Saim20041/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Saim20041/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
@@ -373,6 +374,7 @@ The question i have solved on leetcode with solution are here.
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/Saim20041/LeetCode/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Saim20041/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Saim20041/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saim20041/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Saim20041/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Saim20041/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Saim20041/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -475,6 +477,7 @@ The question i have solved on leetcode with solution are here.
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Saim20041/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Saim20041/LeetCode/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Saim20041/LeetCode/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saim20041/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Saim20041/LeetCode/tree/master/2248-intersection-of-multiple-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/Saim20041/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2418-sort-the-people](https://github.com/Saim20041/LeetCode/tree/master/2418-sort-the-people) |
@@ -538,6 +541,7 @@ The question i have solved on leetcode with solution are here.
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Saim20041/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Saim20041/LeetCode/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Saim20041/LeetCode/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saim20041/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Saim20041/LeetCode/tree/master/2248-intersection-of-multiple-arrays) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Saim20041/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Saim20041/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
