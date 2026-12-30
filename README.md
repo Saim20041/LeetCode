@@ -165,6 +165,7 @@ The question i have solved on leetcode with solution are here.
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Saim20041/LeetCode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Saim20041/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2126-destroying-asteroids](https://github.com/Saim20041/LeetCode/tree/master/2126-destroying-asteroids) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/Saim20041/LeetCode/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Saim20041/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Saim20041/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Saim20041/LeetCode/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -382,6 +383,7 @@ The question i have solved on leetcode with solution are here.
 | [2418-sort-the-people](https://github.com/Saim20041/LeetCode/tree/master/2418-sort-the-people) |
 | [2606-find-the-substring-with-maximum-cost](https://github.com/Saim20041/LeetCode/tree/master/2606-find-the-substring-with-maximum-cost) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Saim20041/LeetCode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/Saim20041/LeetCode/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Saim20041/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/Saim20041/LeetCode/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Saim20041/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -690,6 +692,7 @@ The question i have solved on leetcode with solution are here.
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Saim20041/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2501-longest-square-streak-in-an-array](https://github.com/Saim20041/LeetCode/tree/master/2501-longest-square-streak-in-an-array) |
 | [2606-find-the-substring-with-maximum-cost](https://github.com/Saim20041/LeetCode/tree/master/2606-find-the-substring-with-maximum-cost) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/Saim20041/LeetCode/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3693-climbing-stairs-ii](https://github.com/Saim20041/LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Saim20041/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Saim20041/LeetCode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
