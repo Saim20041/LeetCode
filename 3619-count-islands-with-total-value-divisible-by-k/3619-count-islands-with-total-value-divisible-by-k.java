@@ -20,10 +20,10 @@ class Solution {
         }
         long sum = grid[i][j];
         grid[i][j] = 0;
-        long case1 = helper(i+1, j, grid);
-        long case2 = helper(i, j+1, grid);
-        long case3 = helper(i-1, j, grid);
-        long case4 = helper(i, j-1, grid);
-        return sum + case1 + case2 + case3 + case4;
+        sum+= helper(i+1, j, grid);
+        sum+= helper(i, j+1, grid);
+        sum+= helper(i-1, j, grid);
+        sum+= helper(i, j-1, grid);
+        return sum;
     }
 }
