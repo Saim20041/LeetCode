@@ -128,6 +128,7 @@ The question i have solved on leetcode with solution are here.
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Saim20041/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2711-difference-of-number-of-distinct-values-on-diagonals](https://github.com/Saim20041/LeetCode/tree/master/2711-difference-of-number-of-distinct-values-on-diagonals) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Saim20041/LeetCode/tree/master/2733-neither-minimum-nor-maximum) |
+| [2865-beautiful-towers-i](https://github.com/Saim20041/LeetCode/tree/master/2865-beautiful-towers-i) |
 | [2951-find-the-peaks](https://github.com/Saim20041/LeetCode/tree/master/2951-find-the-peaks) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Saim20041/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Saim20041/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -456,6 +457,7 @@ The question i have solved on leetcode with solution are here.
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Saim20041/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Saim20041/LeetCode/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/Saim20041/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+| [2865-beautiful-towers-i](https://github.com/Saim20041/LeetCode/tree/master/2865-beautiful-towers-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Saim20041/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
 |  |
@@ -720,6 +722,7 @@ The question i have solved on leetcode with solution are here.
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Saim20041/LeetCode/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Saim20041/LeetCode/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/Saim20041/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+| [2865-beautiful-towers-i](https://github.com/Saim20041/LeetCode/tree/master/2865-beautiful-towers-i) |
 ## Enumeration
 |  |
 | ------- |
