@@ -7,7 +7,7 @@ class Solution {
             }
         }
         int secLargest = 2;
-        int res = -1;
+
         for(int i = 9; i >=0; i--){
             if(nums[i] > 0){
                 if(secLargest == 1){
@@ -18,6 +18,6 @@ class Solution {
                 }
             }
         }
-        return res;
+        return -1;
     }
 }
